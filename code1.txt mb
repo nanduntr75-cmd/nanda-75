@@ -1,0 +1,5 @@
+this is the version1 for github 
+
+a=int(input("enter a number")
+if a%2==0:
+   print("the number is even",a)
