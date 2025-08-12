@@ -1,6 +1,6 @@
-this is the version-3 
+this is the version-4 
 
 
 a=int(input("enter a number:")
-if a%2=0:
+if a%3=0:
    print("the number is prime",a)
